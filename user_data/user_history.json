@@ -1,0 +1,93 @@
+{
+    "resumes": [
+        {
+            "name": "Indra Varma",
+            "email": "indra@example.com",
+            "skills": [
+                "Python",
+                "FastAPI",
+                "LangChain"
+            ],
+            "experience": "3 years building APIs and AI apps",
+            "enhance": true,
+            "improved_text": "LLM not configured. Set OPENAI_API_KEY in environment."
+        },
+        {
+            "name": "Indra Varma",
+            "email": "indra8688@gmail.com",
+            "skills": [
+                "Python",
+                "FastAPI",
+                "LangChain"
+            ],
+            "experience": "3 years building APIs and AI apps",
+            "enhance": true,
+            "improved_text": "LLM not configured. Set OPENAI_API_KEY in environment."
+        },
+        {
+            "name": "Indra Varma",
+            "email": "indra@example.com",
+            "skills": [
+                "Python",
+                "FastAPI",
+                "LangChain"
+            ],
+            "experience": "3 years of experience building APIs and AI apps",
+            "enhance": true,
+            "improved_text": "LLM not configured. Set OPENAI_API_KEY in environment."
+        }
+    ],
+    "applications": [
+        {
+            "query": "Python",
+            "location": "Hyderabad\n",
+            "results": [
+                {
+                    "title": "Python Engineer",
+                    "company": "TechCorp",
+                    "location": "Hyderabad\n"
+                },
+                {
+                    "title": "Senior Python Specialist",
+                    "company": "Innovate Ltd",
+                    "location": "Hyderabad\n"
+                }
+            ]
+        },
+        {
+            "query": "Python",
+            "location": "Hyderabad\n",
+            "results": [
+                {
+                    "title": "Python Engineer",
+                    "company": "TechCorp",
+                    "location": "Hyderabad\n"
+                },
+                {
+                    "title": "Senior Python Specialist",
+                    "company": "Innovate Ltd",
+                    "location": "Hyderabad\n"
+                }
+            ]
+        }
+    ],
+    "interviews": [
+        {
+            "role": "Data Engineer",
+            "qa": [
+                {
+                    "question": "Why do you want to work as a Data Engineer?",
+                    "answer": "I enjoy solving data problems and optimizing pipelines."
+                },
+                {
+                    "question": "Describe a project you worked on.",
+                    "answer": "I built a data pipeline using Airflow and Spark."
+                }
+            ],
+            "questions": [
+                "Why do you want to work as a Data Engineer?",
+                "Describe a challenging project you handled as a Data Engineer."
+            ]
+        }
+    ]
+}
